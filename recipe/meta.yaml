@@ -3,7 +3,7 @@
 
 package:
   name: r-hdf5lib
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2833b99239fb0ed7fd094b24e1539c065542544856efa0e3d28cb293a36d1562
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
